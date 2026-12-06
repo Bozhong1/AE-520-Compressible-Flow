@@ -1,0 +1,25 @@
+\RequirePackage{etoolbox}
+\documentclass[11pt]{homework}
+\ifXeTeX
+  \AtEndPreamble{\microtypesetup{tracking=false}}
+\fi
+\author{Boyang Chen}
+\class{AE 520 Compressible Flow}
+\date{December 6, 2026}
+\title{Homework 4}
+\newcommand{\partlabel}[1]{\par\addvspace{0.6\baselineskip}\Needspace{4\baselineskip}\noindent\textbf{#1}\quad\ignorespaces}
+\setlength{\parindent}{0pt}
+\allowdisplaybreaks[1]
+
+\begin{document}
+\maketitle
+\input{solutions/problem1}
+\clearpage
+\input{solutions/problem2}
+\clearpage
+\input{solutions/problem3}
+\clearpage
+\input{solutions/problem4}
+\par\addvspace{1.2\baselineskip}
+{\small\textit{AI assistance:} ChatGPT helped draft the derivations and explanations, compute and check the numerical results, and prepare the figures and LaTeX document.}
+\end{document}

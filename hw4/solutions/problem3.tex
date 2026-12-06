@@ -1,0 +1,68 @@
+\section*{Problem 3}
+$M_1=4.0$, $T_1=300~\mathrm K$, $p_1=100~\mathrm{kPa}$,
+$\gamma=1.4$. Angles are counterclockwise from the state-1 flow.
+The planar flow is steady and adiabatic. The continuous turn is isentropic up to $P$.
+
+\partlabel{(a)}
+% L21, Unit 5 Part 2 slides, PDF pp. 4--7. Compression decreases nu.
+\[
+\nu(M)=\sqrt{\frac{\gamma+1}{\gamma-1}}
+\tan^{-1}\sqrt{\frac{\gamma-1}{\gamma+1}(M^2-1)}
+-\tan^{-1}\sqrt{M^2-1},\qquad F(M)=1+\frac{\gamma-1}{2}M^2.
+\]
+\begin{align*}
+\nu(M_2)&=\nu(4)-20^\circ=45.78482^\circ
+\quad\Longrightarrow\quad \boxed{M_2=2.80187},\\
+\frac{T_2}{T_1}&=\frac{F(M_1)}{F(M_2)}
+=\frac{4.2}{1+0.2(2.80187)^2}=\boxed{1.63418},\\
+\frac{p_2}{p_1}&=\left(\frac{T_2}{T_1}\right)^{\gamma/(\gamma-1)}
+=(1.63418)^{3.5}=\boxed{5.57893}.
+\end{align*}
+
+\partlabel{(b)}
+% L19, Unit 5 Part 1 slides, PDF pp. 8, 12--14, 20. L9 PDF p. 4 Eq. (23).
+\begin{align*}
+\tan\theta&=2\cot\beta\,
+ \frac{M_1^2\sin^2\beta-1}{M_1^2(\gamma+\cos 2\beta)+2},\\
+\theta=20^\circ&\quad\Longrightarrow\quad\beta_{\mathrm w}=32.46390^\circ,\\
+\frac{p_{\mathrm{sh}}(20^\circ)}{p_1}
+&=1+\frac{2\gamma}{\gamma+1}(M_1^2\sin^2\beta_{\mathrm w}-1)
+=5.21157<5.57893.
+\end{align*}
+The upper stream requires a larger turn to raise its pressure.
+The boundary of the lower stream turns counterclockwise, away from the gas below it.
+A centered expansion lowers its pressure: for $\theta>20^\circ$, the upper shock pressure rises
+and the lower pressure falls.
+
+\partlabel{(c)}
+% L20, Unit 5 Part 1 slides, PDF pp. 25--27. L21, Unit 5 Part 2 slides, PDF pp. 7--11.
+\[
+\theta_3=\theta_4=\theta,\qquad p_3=p_4,\qquad
+\nu(M_4)=\nu(M_2)+(\theta-20^\circ).
+\]
+\begin{align*}
+P_U(\theta)&=1+\frac{2\gamma}{\gamma+1}
+ [M_1^2\sin^2\beta_{\mathrm w}(\theta)-1],\\
+P_L(\theta)&=\frac{p_2}{p_1}
+ \left[\frac{F(M_2)}{F(M_4(\theta))}\right]^{\gamma/(\gamma-1)},\\
+P_U(\theta)-P_L(\theta)&=0,\quad 20^\circ<\theta<21^\circ
+\quad\Longrightarrow\quad
+\boxed{\theta_{\mathrm{slip}}=20.49523^\circ},\qquad
+\boxed{\frac{p_3}{p_1}=\frac{p_4}{p_1}=5.37937}.
+\end{align*}
+\begin{center}
+\includegraphics[width=0.94\linewidth]{figures/HW4_P3_pressure_deflection.pdf}
+\end{center}
+
+\partlabel{(d)}
+% L19 Unit 5 Part 1 PDF pp. 8, 12--13. L9 PDF p. 3 Eq. (21).
+% L21 Unit 5 Part 2 PDF p. 5 (expansion from state 2).
+\begin{align*}
+\beta_c&=\beta_{\mathrm w}(20.49523^\circ)=\boxed{33.02992^\circ},
+& M_{n1}&=4\sin\beta_c=2.18031,\\
+M_{n3}&=\sqrt{\frac{1+0.2M_{n1}^2}{1.4M_{n1}^2-0.2}}=0.54972,
+& M_3&=\frac{M_{n3}}{\sin(\beta_c-\theta_{\mathrm{slip}})}
+=\boxed{2.53293},\\
+\nu(M_4)&=45.78482^\circ+0.49523^\circ=46.28005^\circ,
+& M_4&=\boxed{2.82576}.
+\end{align*}

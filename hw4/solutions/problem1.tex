@@ -1,0 +1,64 @@
+\section*{Problem 1}
+Positive $x$ is to the right. Steady, adiabatic normal shock in its own frame;
+calorically perfect air, $\gamma=1.4$, $R=287~\mathrm{J/(kg\,K)}$,
+$c_p=\gamma R/(\gamma-1)=1004.5~\mathrm{J/(kg\,K)}$.
+Let $u_i=V_i-V_s<0$ and $U_i=|u_i|$.
+
+\partlabel{(a)}
+% L15, Unit 4 notes pp. 8--9, Eqs. (30), (37)--(40).
+\begin{align*}
+ a_1&=\sqrt{\gamma RT_1}=347.1887~\mathrm{m/s},\qquad
+ \Delta V=V_2-V_1=U_1-U_2=434~\mathrm{m/s},\\
+ \Delta V&=\frac{2a_1}{\gamma+1}\left(M_s-\frac{1}{M_s}\right),\qquad
+ K=\frac{(\gamma+1)\Delta V}{2a_1}=1.50005,\\
+ M_s^2-KM_s-1&=0\quad\Longrightarrow\quad
+ \boxed{M_s=\frac{K+\sqrt{K^2+4}}{2}=2.00004},\quad M_s>1,\\
+ V_s&=V_1+a_1M_s=\boxed{794.391~\mathrm{m/s}}\quad\text{(rightward)}.
+\end{align*}
+
+\partlabel{(b)}
+% L9, pp. 3--4, Eqs. (22)--(24); L15, p. 8, Eqs. (31), (36).
+\begin{align*}
+ \frac{p_2}{p_1}&=1+\frac{2\gamma}{\gamma+1}(M_s^2-1)=4.50018,
+ &p_2&=\boxed{450.018~\mathrm{kPa}},\\
+ r=\frac{\rho_2}{\rho_1}&=\frac{(\gamma+1)M_s^2}{2+(\gamma-1)M_s^2}=2.66672,
+ &T_2&=T_1\frac{p_2/p_1}{r}=\boxed{506.260~\mathrm K}.
+\end{align*}
+\[
+ u_1=-694.391~\mathrm{m/s},\quad u_2=u_1/r=-260.391~\mathrm{m/s},
+ \quad V_{2,\mathrm{calc}}=V_s+u_2=\boxed{534.000~\mathrm{m/s}}.
+\]
+
+\partlabel{(c)}
+% L15, p. 8, Eq. (34), and p. 10.
+\[
+ a_2=\sqrt{\gamma RT_2}=451.016~\mathrm{m/s},\qquad
+ \begin{array}{lcc}
+  \text{Frame} & M_1 & M_2\\ \hline
+  \text{Laboratory } (|V_i|/a_i)&0.28803&1.18399\\
+  \text{Shock-fixed } (U_i/a_i)&2.00004&0.57734
+ \end{array}
+\]
+
+\partlabel{(d)}
+% L7, p. 2, Eqs. (141)--(143); L3, p. 2, Eqs. (77)--(78).
+For speed $W$ measured in the chosen frame,
+\[
+ T_0=T+\frac{W^2}{2c_p},\qquad
+ p_0=p\left(\frac{T_0}{T}\right)^{\gamma/(\gamma-1)}.
+\]
+\[
+ \begin{array}{lrrrr}
+  \text{Frame}&T_{0,1}\,(\mathrm K)&T_{0,2}\,(\mathrm K)&
+  p_{0,1}\,(\mathrm{kPa})&p_{0,2}\,(\mathrm{kPa})\\ \hline
+  \text{Laboratory} &304.978&648.199&105.929&1068.815\\
+  \text{Shock-fixed}&540.009&540.009&782.492&564.064
+ \end{array}
+\]
+% L9, p. 4, Eqs. (25)--(26); L15, p. 9, Eqs. (41)--(45).
+In the shock frame, $h+u^2/2$ is conserved. Hence $T_0$ is constant and
+the entropy rise $\Delta s=c_p\ln(T_2/T_1)-R\ln(p_2/p_1)=93.94~\mathrm{J/(kg\,K)}$
+gives $p_{0,2}/p_{0,1}=\exp(-\Delta s/R)<1$.
+In the laboratory, $\Delta h_0=V_s(V_2-V_1)=344.77~\mathrm{kJ/kg}$.
+The rise in $T_0$ is large enough that
+$\ln(p_{0,2}/p_{0,1})=(c_p/R)\ln(T_{0,2}/T_{0,1})-\Delta s/R>0$.

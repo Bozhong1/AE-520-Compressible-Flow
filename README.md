@@ -2,6 +2,7 @@
 
 ## Homework
 
+- [HW4 submission PDF](hw4/preview/Boyang_Chen_AE520_HW4.pdf) and [editable LaTeX](hw4/hw4.tex): moving shocks, expansion waves and reflection, continuous compression, and oblique-shock reflection.
 - [HW3](hw3/README.md): complete solutions for Problems 1-4, with a Mollier diagram and numerical calculations.
 - [HW3 PDF](hw3/preview/Boyang_Chen_AE520_HW3.pdf)
 - [HW3 LaTeX](hw3/hw3.tex)
@@ -15,11 +16,11 @@
 - [HW1 LaTeX](hw1/hw1.tex)
 - [Separate MATLAB files](hw1/matlab/)
 
-Each homework has its own folder, solution files, MATLAB scripts, and template dependencies.
+Each homework folder contains its solutions, calculations, and template dependencies.
 
 ## Overleaf
 
-Keep the root `main.tex` selected as the Main document. It currently imports `hw3/hw3.tex`; edit the actual homework inside `hw3/`. To compile HW1 or HW2 instead, change the last line to `\import{hw1/}{hw1.tex}` or `\import{hw2/}{hw2.tex}`. This follows [Overleaf's documented proxy-main pattern](https://docs.overleaf.com/getting-started/recompiling-your-project/the-main-document).
+Keep the root `main.tex` selected as the Main document. It imports `hw4/hw4.tex`. Edit the current homework inside `hw4/`. To compile an earlier assignment, select its folder and file in the same import statement.
 
 Pull the latest GitHub changes in **Integrations > GitHub**, then recompile. GitHub synchronization is manual.
 

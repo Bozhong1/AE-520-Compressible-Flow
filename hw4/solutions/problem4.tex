@@ -1,0 +1,67 @@
+\section*{Problem 4}
+
+$M_1=4$, $\gamma=1.4$. Take the wall parallel to the $x$ axis, with absolute flow directions
+$\phi_1=0$, $\phi_2=+\theta$, and $\phi_3=0$. For each steady, planar oblique shock,
+$M$ denotes its local upstream Mach number, $\beta$ its inclination to the local upstream flow,
+and $\delta$ the magnitude of its turn.
+% L19, Unit 5 Part 1 slides 8, 12--14; L9 notes PDF pp. 3--4, Eqs. (21), (23).
+\begin{align*}
+\tan\delta(M,\beta)&=2\cot\beta
+ \frac{M^2\sin^2\beta-1}{M^2(\gamma+\cos 2\beta)+2},\qquad M_n=M\sin\beta,\\
+P(M,\beta)&\equiv\frac{p_{\mathrm{out}}}{p_{\mathrm{in}}}
+ =1+\frac{2\gamma}{\gamma+1}(M_n^2-1),\\
+M_{\mathrm{out}}&=\frac{1}{\sin(\beta-\delta)}
+  \sqrt{\frac{1+(\gamma-1)M_n^2/2}{\gamma M_n^2-(\gamma-1)/2}}.
+\end{align*}
+Let $\beta_*(M)$ maximize $\delta(M,\beta)$, and let
+$\delta_{\max}(M)=\delta(M,\beta_*)$. The weak root is in
+$\sin^{-1}(1/M)\leq\beta\leq\beta_*$.
+% L20, Unit 5 Part 1 slides 21--24, 29--30; both limit definitions: HW4 p. 2.
+\partlabel{(a)}
+\begin{align*}
+\delta(4,\beta_i)&=\theta,\qquad \delta(M_2,\beta_r)=\theta,\\
+\frac{p_3}{p_1}&=P(4,\beta_i)P(M_2,\beta_r),\\
+P(4,90^\circ)&=1+\frac{2(1.4)}{2.4}(4^2-1)=18.500.
+\end{align*}
+Bisection of $P(4,\beta_i)P(M_2,\beta_r)-18.500=0$ on $[20^\circ,24^\circ]$
+with both shocks on the weak branch gives
+\[
+\boxed{\theta_N=20.8542^\circ,\quad \beta_i=33.4438^\circ,\quad
+M_2=2.50707,\quad p_3/p_1=18.500.}
+\]
+Here $\beta_r=43.9213^\circ$ and $p_3/p_1=(5.50300)(3.36180)$.
+
+\partlabel{(b)}
+At detachment, the reflected weak and strong roots coincide:
+\[
+\left.\frac{\partial\delta}{\partial\beta}\right|_{M_2,\beta_r}=0,\qquad
+\beta_r=\beta_*(M_2),\qquad \delta_{\max}(M_2(\theta_D))-\theta_D=0.
+\]
+Bisection in $\theta$ on $[24^\circ,28^\circ]$ gives
+\[
+\boxed{\theta_D=25.6067^\circ,\quad \beta_i=39.2324^\circ,\quad
+M_2=2.16559,\quad p_3/p_1=31.3859.}
+\]
+Here $\beta_r=64.6162^\circ$ and $p_3/p_1=(7.30028)(4.29927)$.
+
+\partlabel{(c)}
+\[
+\boxed{20.8542^\circ<\theta<25.6067^\circ.}
+\]
+Below $\theta_N$, regular reflection is the only pattern admitted by the stated
+criteria. Inside the interval, either regular or Mach reflection is possible.
+Above $\theta_D$, Mach reflection is required while the incident shock remains attached.
+At $\theta_N$ the regular-reflection pressure equals the direct normal-shock pressure;
+at $\theta_D$ regular reflection just satisfies the wall turn.
+
+\partlabel{(d)}
+Using $\beta$ as the curve parameter, the incident and reflected curves are
+\begin{align*}
+(\phi,p/p_1)_{\mathrm{inc}}&=(\delta(4,\beta),P(4,\beta)),\\
+(\phi,p/p_1)_{\mathrm{refl}}&=(\theta-\delta(M_2,\beta), (p_2/p_1)P(M_2,\beta)).
+\end{align*}
+At $\phi=0$, the limiting wall pressures are $\boxed{p_{3,N}/p_1=18.500}$
+and $\boxed{p_{3,D}/p_1=31.3859}$.
+\begin{center}
+\includegraphics[width=0.96\linewidth]{figures/HW4_P4_polars.pdf}
+\end{center}

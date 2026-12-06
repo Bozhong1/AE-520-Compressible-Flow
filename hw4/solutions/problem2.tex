@@ -1,0 +1,73 @@
+\section*{Problem 2}
+Choose $+x$ to the right. In the smooth, one-dimensional, isentropic driver flow,
+$p/\rho^\gamma=\mathrm{const.}$, $a^2=\gamma p/\rho$, and
+$J_\pm=u\pm2a/(\gamma-1)$ is constant on $dx/dt=u\pm a$, respectively.
+Here $\gamma=1.4$, $a_4=a_1=400~\mathrm{m/s}$, $u_4=u_1=0$, and $x_w=-2.0~\mathrm{m}$.
+
+\partlabel{(a)}
+% L16, Eqs. (59)--(62); L17, Eqs. (85), (87)--(89).
+\begin{align*}
+a_3&=a_4(p_3/p_4)^{(\gamma-1)/(2\gamma)}
+=400(0.50)^{1/7}=\boxed{362.29~\mathrm{m/s}},\\
+J_{+,3}=J_{+,4}\quad&\Longrightarrow\quad
+u_3=\frac{2(a_4-a_3)}{\gamma-1}=\boxed{188.55~\mathrm{m/s}},
+\qquad M_3=\frac{u_3}{a_3}=\boxed{0.52045}.
+\end{align*}
+
+\partlabel{(b)}
+% L16, Eq. (65); L17, Eqs. (81)--(83).
+\[
+\begin{array}{c|cc}
+ & dx/dt=u-a~(\mathrm{m/s}) & dt/dx~(\mathrm{ms/m})\\ \hline
+\text{Head (state 4)} & -400.00 & -2.5000\\
+\text{Tail (state 3)} & -173.74 & -5.7558
+\end{array}
+\]
+Both edges start at $(x,t)=(0,0)$ and propagate to the left.
+The solid incoming rays in the diagram below give the initial centered fan and its path to the wall.
+
+\partlabel{(c)}
+% L18, Eqs. (90)--(93).
+\begin{align*}
+r&=\frac{p_2}{p_1}=\frac{0.50}{0.10}=5,\qquad
+M_s=\sqrt{1+\frac{\gamma+1}{2\gamma}(r-1)}=\boxed{2.1044},\\
+V_s&=a_1M_s=\boxed{841.77~\mathrm{m/s}},\qquad
+u_2=\frac{2a_1}{\gamma+1}\left(M_s-\frac{1}{M_s}\right)
+=\boxed{543.08~\mathrm{m/s}} .
+\end{align*}
+A contact surface requires $p_2=p_3$ and $u_2=u_3$.
+Here $u_2-u_3=354.52~\mathrm{m/s}$, so these separate states cannot adjoin at a contact.
+
+\partlabel{(d)}
+% L16, Eqs. (61)--(70); L17, Eqs. (74)--(85).
+\[
+t_H=\frac{x_w}{-a_4}=5.000~\mathrm{ms},\qquad
+t_{\mathrm{straight}}=\frac{x_w}{u_3-a_3}=11.512~\mathrm{ms}.
+\]
+After $t_H$, reflected $C_+$ curves cross the incoming tail. To trace the tail,
+set $J_{-,i}$ at equally spaced values from $-5a_4$ to $u_3-5a_3$.
+The first reflected $C_+$ meets each incident ray at
+$t_i=t_H(a_4/a_i)^3$, $x_i=(u_i-a_i)t_i$
+(from $t\,d(x/t)/dt=2a$ in the centered fan).
+Use $J_{+,j}=-J_{-,j}$ from the wall, $u=(J_++J_-)/2$,
+$a=(\gamma-1)(J_+-J_-)/4$, and the mean endpoint speeds $u\pm a$
+between successive intersections. With 100 intervals the tail reaches the wall at
+$\boxed{t_w\simeq9.980~\mathrm{ms}}$.
+\begin{center}
+\includegraphics[width=0.82\linewidth]{figures/HW4_P2_wall.png}
+\end{center}
+\begin{align*}
+J_{-,w}=J_{-,3}:\quad
+-\frac{2a_w}{\gamma-1}&=u_3-\frac{2a_3}{\gamma-1}
+=-1622.89~\mathrm{m/s},\\
+\frac{a_w}{a_4}&=\frac{2a_3-a_4}{a_4}=\boxed{0.81145},\qquad
+\frac{p_w}{p_4}=\left(\frac{a_w}{a_4}\right)^{2\gamma/(\gamma-1)}
+=\boxed{0.23164}.
+\end{align*}
+
+\partlabel{(e)}
+% L16, Eqs. (61)--(64).
+\[
+J_{+,w}=u_w+\frac{2a_w}{\gamma-1}=-J_{-,3}
+=\boxed{+1622.89~\mathrm{m/s}} .
+\]
