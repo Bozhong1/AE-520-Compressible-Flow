@@ -11,4 +11,4 @@ Open the project-root `main.tex` in Overleaf. It imports `hw4/hw4.tex`, which re
 
 Run `python hw4/python/check_hw4.py` from the project root to reproduce the numerical checks with the Python standard library.
 
-The PDF in `preview/` was rendered from the submission's LaTeX expressions and figures using KaTeX and Chromium. The local TeX engine lacked its required resource bundle. Overleaf can typeset the editable project with the supplied homework class. This class comes from [simurgh9/hw](https://github.com/simurgh9/hw). Its license is in [COPYING](COPYING).
+Run the three scripts in `hw4/matlab/` to regenerate the figures. Each script computes the plotted curves and uses MATLAB's `exportgraphics` to write a vector PDF in `hw4/figures/`. The submission PDF in `preview/` embeds these exports on pages 3, 5, and 7. Overleaf can typeset the editable project using the same three PDFs and the supplied homework class. This class comes from [simurgh9/hw](https://github.com/simurgh9/hw). Its license is in [COPYING](COPYING).
